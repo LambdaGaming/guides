@@ -9,7 +9,7 @@
 	<body>
 		<div class="main">
 			<h1>Switching to Linux</h1>
-			<h3 style="text-align:center">By <a href="https://github.com/LambdaGaming">OPGman<br></a>Published on June 12, 2024<br>Last updated on October 19, 2026</h3>
+			<h3 style="text-align:center">By <a href="https://github.com/LambdaGaming">OPGman<br></a>Published on June 12, 2024<br>Last updated on November 29, 2026</h3>
 			<h2>Table of Contents</h2>
 			<div class="toc">
 				<ol>
@@ -48,9 +48,9 @@
 			<p>As a long time Windows user, the idea of switching to Linux used to be nothing but a joke to me. Over the years however, Microsoft has added more and more features that bloat the OS, introduce security and privacy concerns, and generally just make the user experience worse. In early 2024, all of this annoyed me enough to start looking into Linux. It didn't take long for me to realize that it was a suitable alternative, and since then I've been daily driving Linux with no regrets. This guide will cover why I think Linux is generally a better alternative to Windows, how to get started using it, and many of the differences between Linux and Windows that you should know.<p>
 			<p>Before we start, please take note of a few things:</p>
 			<ul>
-				<li>Linux is <b>NOT</b> perfect. Don't go into it thinking that it's going to work flawlessly and do everything better than Windows. This type of mindset is unrealistic and tends to cause people to stay on Windows out of frustration or disappointment. You don't need to be extremely tech-savvy to use Linux, but you do need to have realistic expectations, patience, and a willingness to learn and do basic research.</li>
+				<li>Linux is <b>NOT</b> perfect. Don't go into it thinking that it's going to work flawlessly and do everything better than Windows. This type of mindset is unrealistic and tends to cause people to stay on Windows out of frustration or disappointment. You don't need to be extremely tech-savvy to use Linux, but you do need to have realistic expectations, patience, and a willingness to learn.</li>
 				<li>This guide is mainly designed for Windows users. While macOS is mentioned occasionally throughout the guide, it's not popular enough in the home user space to justify covering it as extensively as Windows.</li>
-				<li>This guide contains a mix of my own experiences and factual information with citations. While I aim to make the information in this guide 100% accurate and easily verifiable, some information could be wrong or might lack proper citations. If you find any problems or have suggestions to add or change something, feel free to create an issue on <a href="https://github.com/LambdaGaming/Guides">GitHub.</a></li>
+				<li>This guide contains a mix of my own experiences and factual information with citations. While I aim to make the information in this guide 100% accurate and easily verifiable, some information could be wrong or might lack proper citations. If you find any problems or have suggestions to add or change something, feel free to create an issue on <a href="https://github.com/LambdaGaming/guides">GitHub.</a></li>
 			</ul></p>
 			<h1 id="why">Why Linux?</h1>
 			<h2 id="privacy">Privacy</h2>
@@ -168,9 +168,9 @@
 			<h4><a href="https://github.com/ValveSoftware/Proton">Proton</a></h4>
 			<p>Proton is a heavily modified version of Wine created by Valve. It's mainly designed to be used with Steam games, but with the right tools it can be used on programs outside of Steam. It's generally not recommended to use Proton for regular programs unless it has problems running with Wine.</p>
 			<h4><a href="https://github.com/GloriousEggroll/proton-ge-custom">Proton GE</a></h4>
-			<p>Proton GE is a fork of Proton created by GloriousEggroll. It contains patches for specific games that aren't included in regular Proton. If you have a game that doesn't work with any version of Proton, Proton GE might be the solution.</p>
+			<p>Proton GE is a fork of Proton created by GloriousEggroll. It contains patches for specific games that aren't included in regular Proton. If you have a game that has issues running on regular Proton, Proton GE might be the solution.</p>
 			<h4><a href="https://github.com/sonic2kk/steamtinkerlaunch">SteamTinkerLaunch</a></h4>
-			<p>SteamTinkerLaunch is a GUI wrapper for Proton that allows you to configure a wide range of settings which would otherwise need to be done through the terminal or a script. It's mainly used for modding and benchmarking.</p>
+			<p>SteamTinkerLaunch is a GUI wrapper for Proton that allows you to configure a wide range of settings that would otherwise need to be changed through the terminal or a script. It's mainly used for modding and benchmarking.</p>
 			<h4><a href="https://usebottles.com/">Bottles</a></h4>
 			<p>Bottles allows users to create customizable environments to run Windows apps through Wine. These environments are sandboxed, partly due to the fact that Bottles can only be installed as a Flatpak. This makes the Windows apps running inside of it safer to use, at the cost of occasionally causing compatibility issues. It also provides an interface to install dependencies into the Wine prefix with a click of a button.</p>
 			<h4><a href="https://lutris.net/">Lutris</a></h4>
@@ -185,7 +185,7 @@
 			<h4><a href="https://www.virtualbox.org/">VirtualBox</a></h4>
 			<p>VirtualBox is the easiest virtualization software to setup and use. Everything is configurable from a GUI, and some operating systems can be installed automatically once the ISO and a few setup details are provided. The biggest downside to VirtualBox is that GPU resources are extremely limited. Most programs that use 3D graphics will not run correctly or at all, and even certain 2D programs can feel sluggish.</p>
 			<h4><a href="https://www.qemu.org/">QEMU/KVM</a></h4>
-			<p>KVM is a virtualization module that's built into the Linux kernel, and QEMU is the graphical frontend for KVM. In terms of performance it's probably better than anything else out there because of how low-level it is. By following <a href="https://github.com/HarbourHeading/KVM-GPU-Passthrough">these steps</a>, you can pass your GPU through to the VM to be able to run graphics intensive programs like games, which isn't really possible with any other virtualization software on Linux. The downside is that the setup is extremely tedious and probably not worth it in the end.</p>
+			<p>KVM is a virtualization module that's built into the Linux kernel, and QEMU is the frontend that allows you to interact with it. In terms of performance it's probably better than anything else out there because of how low-level it is. By following <a href="https://github.com/HarbourHeading/KVM-GPU-Passthrough">these steps</a>, you can pass your GPU through to the VM to be able to run graphics intensive programs like games, which isn't really possible with any other virtualization software on Linux. The downside is that the setup is extremely tedious and probably not worth it in the end.</p>
 			<h4><a href="https://github.com/TibixDev/winboat">WinBoat</a></h4>
 			<p>WinBoat uses Docker containers and virtual machines to allow users to easily setup and run Windows apps on Linux, with seamless integration with your Linux desktop so you don't have to deal with a separate Windows desktop inside the VM. It's currently in beta so bugs and instabilities are likely.</p>
 
@@ -203,14 +203,20 @@
 					<tr>
 						<td>Adobe Acrobat</td>
 						<td>No</td>
-						<td>PdfCraft, LibreOffice Draw, Okular, Stirling PDF</td>
+						<td>Firefox, LibreOffice Draw, Okular, Stirling PDF</td>
 						<td></td>
 					</tr>
 					<tr>
 						<td>Adobe Photoshop / Illustrator</td>
 						<td>Yes (Wine)</td>
-						<td>GIMP, Krita, Inkscape, PhotoCraft, VectorCraft</td>
-						<td>Requires Wine 11.4 or newer to be able to install. Older versions that predate Creative Cloud will likely work better.</td>
+						<td>GIMP, Krita, Inkscape</td>
+						<td>Older versions that predate Creative Cloud will likely work better. Requires Wine 11.4 or newer to be able to install.</td>
+					</tr>
+					<tr>
+						<td>Audacity</td>
+						<td>Yes (Native)</td>
+						<td>Ardour</td>
+						<td></td>
 					</tr>
 					<tr>
 						<td>Core Temp / GPU-Z / HWiNFO</td>
@@ -222,7 +228,7 @@
 						<td>EA App</td>
 						<td>Yes (Lutris, Bottles, Wine)</td>
 						<td>N/A</td>
-						<td>Doesn't need manual installation for Steam games.</td>
+						<td>Doesn't need manually installed for Steam games.</td>
 					</tr>
 					<tr>
 						<td>Epic Games Launcher</td>
@@ -234,12 +240,12 @@
 						<td>Fortnite</td>
 						<td>Partially (Proton)</td>
 						<td>N/A</td>
-						<td>Anti-cheat blocks Linux so you can't play online. This is set to change soon.</td>
+						<td>Anti-cheat blocks Linux so you can't play online. This will change once EAC v2 releases.</td>
 					</tr>
 					<tr>
 						<td>Google Chrome / Chromium Browser</td>
 						<td>Yes (Native)</td>
-						<td>Brave, Ungoogled Chromium, Microsoft Edge</td>
+						<td>Brave Origin, Ungoogled Chromium</td>
 						<td></td>
 					</tr>
 					<tr>
@@ -255,9 +261,15 @@
 						<td>Installing drivers for Logitech peripherals isn't necessary; Linux supports them out of the box.</td>
 					</tr>
 					<tr>
+						<td>Macrium Reflect & other disk cloning apps</td>
+						<td>No</td>
+						<td>CloneZilla, dd command</td>
+						<td></td>
+					</tr>
+					<tr>
 						<td>Microsoft Edge</td>
 						<td>Yes (Native)</td>
-						<td>N/A</td>
+						<td>Brave Origin, Ungoogled Chromium</td>
 						<td></td>
 					</tr>
 					<tr>
@@ -265,6 +277,12 @@
 						<td>No</td>
 						<td>LibreOffice, OpenOffice, ArtCraft</td>
 						<td>Older versions that predate Office 365 will likely work with Wine.</td>
+					</tr>
+					<tr>
+						<td>Microsoft Store</td>
+						<td>No</td>
+						<td>Nexus Launcher</td>
+						<td>Alternative is for games only and may not work for all titles.</td>
 					</tr>
 					<tr>
 						<td>Mozilla Firefox</td>
@@ -282,7 +300,7 @@
 						<td>Nvidia Control Panel / GeForce Experience</td>
 						<td>No</td>
 						<td>N/A</td>
-						<td>Control Panel technically exists on Linux but it's extremely barebones. Driver updates are automatically handled by your software manager so you don't have to worry about that.</td>
+						<td>Control Panel technically exists on Linux but it's extremely barebones. Driver updates are handled by your software manager so you don't have to worry about that.</td>
 					</tr>
 					<tr>
 						<td>Nvidia GeForce NOW</td>
@@ -301,6 +319,12 @@
 						<td>No</td>
 						<td>OpenRGB, OpenRazer</td>
 						<td>Alternatives lack a lot of features and support for certain devices.</td>
+					</tr>
+					<tr>
+						<td>Rufus</td>
+						<td>No</td>
+						<td>BalenaEtcher, Raspberry Pi Imager, KDE ISO Image Writer</td>
+						<td></td>
 					</tr>
 					<tr>
 						<td>Spotify</td>
@@ -345,6 +369,12 @@
 						<td>They technically work but they're slow and clunky. Using a native alternative would be better.</td>
 					</tr>
 					<tr>
+						<td>Windows Media Player</td>
+						<td>No</td>
+						<td>VLC, MPV Player, Celluloid, SMPlayer, GNOME Videos, Haruna Video Player</td>
+						<td></td>
+					</tr>
+					<tr>
 						<td>WinSCP</td>
 						<td>No</td>
 						<td>FileZilla</td>
@@ -367,12 +397,12 @@
 
 			<h2 id="misc">Additional Resources</h2>
 			<hr>
-			<p>This guide won't be covering everything related to Linux, but there are a TON of other resources online to help you with anything you might be stuck on or confused about. The ones I recommend are the <a href="https://wiki.archlinux.org/title/Main_page">Arch Wiki</a>, <a href="https://labex.io/linuxjourney">Linux Journey</a>, and <a href="https://www.geeksforgeeks.org/linux-unix/linux-tutorial/">Geeks for Geeks</a>. While searching online for an answer to something, you might find yourself on the toxic side of the Linux community. My advice is to simply ignore whatever the toxic people have to say. Some of them love to belittle newbies and gate keep because they think of the Linux community as some exclusive club, but given the openness of Linux and everything related to it, newbies should be welcomed into the community with open arms.</p>
+			<p>This guide won't be covering everything related to Linux, but there are a ton of other resources online to help you with anything you might be stuck on or confused about. The ones I recommend are the <a href="https://wiki.archlinux.org/title/Main_page">Arch Wiki</a>, <a href="https://labex.io/linuxjourney">Linux Journey</a>, and <a href="https://www.geeksforgeeks.org/linux-unix/linux-tutorial/">Geeks for Geeks</a>. While searching online for an answer to something, you might find yourself on the toxic side of the Linux community. My advice is to simply ignore whatever the toxic people have to say. Some of them love to belittle newbies and gate keep because they think of the Linux community as some exclusive club, but given the openness of Linux and everything related to it, newbies should be welcomed into the community with open arms.</p>
 
 			<h1 id="choosing">Choosing a Distro</h1>
 			<p>Now that you've learned about the basics of Linux, it's time to choose a distro! Below is a list of every popular distro, ranked from most beginner-friendly to least. If you don't feel like reading through the whole list and want to jump in right away, go with <a href="https://www.linuxmint.com/">Mint</a>. It's a stable general-purpose OS with a clean and minimalist desktop environment that'll feel familiar if you're coming from Windows. You can always live boot or dual boot before fully committing to a distro, so if you don't like it you can just try another one.</p>
 			<p>If you're interested in seeing what's out there and what the differences are between popular distros, you can continue reading through this section. Just note that super niche or obscure distros won't be covered here. Anything that isn't already popular isn't worth using for most people, since you're much more likely to run into problems regarding usability, stability, software availability, and documentation.</p>
-			<p>If you're using a PC that has both an integrated GPU and dedicated GPU (such as a gaming laptop), there's only two distros that will automatically run programs with the dedicated GPU when needed: Mint and CachyOS. Every other distro will need some manual tweaking to get that feature working.</p>
+			<p>If you're using a PC that has both an integrated GPU and dedicated GPU (such as a gaming laptop), there are only two distros that will automatically run programs with the dedicated GPU when needed: Mint and CachyOS. Every other distro will need some manual tweaking to get that feature working.</p>
 
 			<button id="DistroListButton" onclick="ToggleVis('DistroList')">Show Distro List</button>
 			<div id="DistroList" class="hidden">
@@ -414,7 +444,20 @@
 					<li>Maintainer: Elementary Inc. (American for-profit corporation)</li>
 				</ul>
 				<img src="elementary.png">
-	
+
+				<h3><a href="https://cachyos.org/">CachyOS</a></h3>
+				<p>CachyOS is an Arch-based distro that uses a customized kernel optimized for maximum performance, particularly in gaming. It contains many configurations and pre-installed apps that make it easy for beginners to use, but it also doesn't hold your hand in the same way that Bazzite or other immutable distros do. It's currently the most popular gaming distro according to the Steam hardware survey, and it's also one of the few distros that provide an easy way to enable support for Easy Anti-Cheat V2.</p>
+				<ul>
+					<li>Beginner friendliness: 8/10</li>
+					<li>Includes starter guide: Yes</li>
+					<li>Includes GUI software manager: Yes</li>
+					<li>Base distro: Arch</li>
+					<li>Default desktop environments: KDE Plasma, GNOME, XFCE, Budgie, Cinnamon, COSMIC, LXDE, LXQt, MATE, UKUI</li>
+					<li>Release type: Rolling</li>
+					<li>Maintainer: CachyOS Team (Self-organized, non-profit group of hobbyists)</li>
+				</ul>
+				<img src="cachy.png">
+
 				<h3><a href="https://ubuntu.com/download/desktop">Ubuntu</a></h3>
 				<p>Ubuntu is another general-purpose OS. It comes with a small amount of software, mainly tailored for office use. The DE is more similar to macOS than Windows. Overall it's simple but robust, which is why it's used as a base for so many other distros. Just note that if you want a different desktop environment, you'll need to get Lubuntu (Lxqt), Kubuntu (KDE Plasma), or Xubuntu (Xfce), which are different distros not directly associated with Ubuntu or each other.</p>
 				<ul>
@@ -427,19 +470,6 @@
 					<li>Maintainer: Canonical Ltd. (English for-profit company)</li>
 				</ul>
 				<img src="ubuntu.png">
-
-				<h3><a href="https://manjaro.org/">Manjaro</a></h3>
-				<p>Manjaro is an Arch-based distro that comes with a good amount of general-purpose software pre-installed. It's had several controversies over the years, with the most notable one being related to stability. Manjaro uses its own repositories, and every package goes through multiple testing phases before being pushed to the main repo. This was a good idea years ago when rolling release distros were very unstable, but nowadays that really isn't the case, so package updates get delayed by multiple weeks for no reason. Ironically, this causes stability issues with packages from the AUR because they rely on package versions from the Arch repos. Despite this, I'm still giving it a 7 because it's an easy way to be introduced to the Arch ecosystem, and casual users will likely not run into many issues.</p>
-				<ul>
-					<li>Beginner friendliness: 7/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Arch</li>
-					<li>Default desktop environments: KDE Plasma, Xfce, GNOME, Cinnamon</li>
-					<li>Release type: Rolling</li>
-					<li>Maintainer: Manjaro GmbH & Co. KG (German for-profit company)</li>
-				</ul>
-				<img src="manjaro.png">
 
 				<h3><a href="https://bazzite.gg/">Bazzite</a></h3>
 				<p>Bazzite is an immutable, gaming-focused distro that comes with a handful of gaming-related software pre-installed. This software includes but is not limited to Steam, Lutris, ProtonPlus, Protontricks, Distrobox, and Waydroid. There are also extra drivers and tweaks included to ensure maximum compatibility out of the box. Programs are mainly installed as Flatpaks, so it might be difficult for beginners to install non-Flatpak software. Since the distro is immutable, much of the core system is read-only and cannot be easily modified, but it also results in a more secure and stable OS.</p>
@@ -454,18 +484,18 @@
 				</ul>
 				<img src="bazzite.png">
 
-				<h3><a href="https://cachyos.org/">CachyOS</a></h3>
-				<p>CachyOS is an Arch-based distro that uses a customized kernel optimized for maximum performance, particularly in gaming. It uses its own repositories but doesn't suffer from the same stability issues that Manjaro does. It's also a little rougher around the edges in terms of the user experience compared to Manjaro, but overall it's still a decent choice for beginners.</p>
+				<h3><a href="https://pop.system76.com/">Pop!_OS</a></h3>
+				<p>Pop!_OS is like a more specialized Ubuntu. It's tailored for power users who do a variety of tasks such as programming, gaming, and creative works. It has it's own highly customizable desktop environment that also supports tiling.</p>
 				<ul>
-					<li>Beginner friendliness: 6/10</li>
-					<li>Includes starter guide: Yes</li>
+					<li>Beginner friendliness: 7/10</li>
+					<li>Includes starter guide: No</li>
 					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Arch</li>
-					<li>Default desktop environments: KDE Plasma, GNOME, XFCE, Budgie, Cinnamon, COSMIC, LXDE, LXQt, MATE, UKUI</li>
-					<li>Release type: Rolling</li>
-					<li>Maintainer: CachyOS Team (Self-organized, non-profit group of hobbyists)</li>
+					<li>Base distro: Ubuntu</li>
+					<li>Default desktop environment: COSMIC</li>
+					<li>Release type: Periodical, roughly every 6-8 months</li>
+					<li>Maintainer: System76, Inc (American for-profit corporation)</li>
 				</ul>
-				<img src="cachy.png">
+				<img src="pop.png">
 
 				<h3><a href="https://nobaraproject.org/">Nobara</a></h3>
 				<p>Nobara is an improved version of Fedora with quality of life features added. Most notably, it allows users to easily install proprietary software. It's tailored for gaming but it's not as gaming-focused as Bazzite. It was created by GloriousEggroll, who also created Proton GE.</p>
@@ -481,7 +511,7 @@
 				<img src="nobara.png">
 
 				<h3><a href="https://www.debian.org/">Debian</a></h3>
-				<p>Debian is a very stable and robust distro. Software versions are typically held back until it's been verified to not cause bugs or other types of compatibility issues. It offers a wide variety of desktop environments but comes with a minimal amount of software, making it not as straightforward to use as some other distros.</p>
+				<p>Debian is a very old yet stable and robust distro. Software versions are typically held back until it's been verified to not cause bugs or other types of compatibility issues. It offers a wide variety of desktop environments but comes with a minimal amount of software, making it not as straightforward to use as some other distros.</p>
 				<ul>
 					<li>Beginner friendliness: 6/10</li>
 					<li>Includes starter guide: No</li>
@@ -506,18 +536,18 @@
 				</ul>
 				<img src="fedora.png">
 	
-				<h3><a href="https://pop.system76.com/">Pop!_OS</a></h3>
-				<p>Pop!_OS is like a more specialized Ubuntu. It's tailored for power users who do a variety of tasks such as programming, gaming, and creative works. Currently, the OS is in a somewhat buggy and unfinished state due to the developers prematurely releasing their new desktop environment. It's still usable, but beginners should generally avoid it until these issues are resolved.</p>
+				<h3><a href="https://manjaro.org/">Manjaro</a></h3>
+				<p>Manjaro is a controversial and mostly redundant distro. Its software manager tends to be buggy, it unnecessarily delays package updates for up to 3 weeks for the sake of testing packages that don't need tested, it has stability issues with AUR packages (caused by the previous point), and its development team is filled with more drama than usual. So why is it even listed here? Mainly because casual users won't be affected by any of this for the most part. It's still good for dipping your feet into the Arch ecosystem. Just be aware that there are similar distros such as CachyOS and EndeavourOS that might provide a better experience depending on your skill level and use cases.</p>
 				<ul>
 					<li>Beginner friendliness: 5/10</li>
-					<li>Includes starter guide: No</li>
+					<li>Includes starter guide: Yes</li>
 					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Ubuntu</li>
-					<li>Default desktop environment: COSMIC</li>
-					<li>Release type: Periodical, roughly every 6-8 months</li>
-					<li>Maintainer: System76, Inc (American for-profit corporation)</li>
+					<li>Base distro: Arch</li>
+					<li>Default desktop environments: KDE Plasma, Xfce, GNOME, Cinnamon</li>
+					<li>Release type: Rolling</li>
+					<li>Maintainer: Manjaro GmbH & Co. KG (German for-profit company)</li>
 				</ul>
-				<img src="pop.png">
+				<img src="manjaro.png">
 
 				<h3><a href="https://get.opensuse.org/desktop/">openSUSE</a></h3>
 				<p>openSUSE is catered more towards technical people but it's not insanely complex to get into. It offers two separate versions that differ in the way the distro receives updates. Tumbleweed is a rolling release and is always running the newest software, while Leap receives one major update per year and does not constantly push new software versions. Despite being a rolling release distro, Tumbleweed packages are tested to ensure stability, similar to Manjaro but it's actually stable.</p>
@@ -614,7 +644,7 @@
 				<p>Slackware is a very old distro (in fact, one of the first), that is still being maintained to this day. It's extremely lightweight and will run on just about anything that has at least 64 MB of RAM, making it ideal for 15+ year old machines that struggle to run modern distros. Setting up and maintaining this distro is unusual compared to modern distros, so it isn't recommended for daily driving.</p>
 	
 				<h3><a href="https://www.kali.org/">Kali</a></h3>
-				<p>Kali Linux is a highly specialized distro focused around cybersecurity. It comes with a huge amount of tools used for password cracking, forensic analysis, packet sniffing, network attacks, and much more. It's not meant for daily driving, but it might still be worth checking out if you're into cybersecurity.</p>
+				<p>Kali Linux is entirely focused around cybersecurity. It comes with a huge amount of tools used for password cracking, forensic analysis, packet sniffing, network attacks, and much more. It's not meant for daily driving, but it might still be worth checking out if you're into cybersecurity.</p>
 	
 				<h3><a href="https://store.steampowered.com/steamos">SteamOS</a></h3>
 				<p>SteamOS is a specialized Arch Linux-based OS developed by Valve. It is mainly used with handhelds and other small form factor systems such as the Steam Deck, Steam Machine, and Lenovo Legion Go. While it can be installed on regular PCs, I don't recommend doing so because it contains a limited set of pre-installed software and does not support Nvidia GPUs out of the box. If you want a similar experience with a larger selection of pre-installed software and Nvidia GPU support, check out Bazzite.</p>
@@ -623,12 +653,12 @@
 				<p>Linux From Scratch is not a distro, but a book. It explains how to build your own custom Linux system from the ground up. It's designed for enthusiasts who want to build a system that is tailored exactly to their needs and wants.</p>
 
 				<h3><a href="https://www.freebsd.org/">FreeBSD</a></h3>
-				<p>FreeBSD is NOT Linux, but I'm putting it here to avoid confusion because some people think it is. It's actually based on Unix, which is a much older OS made by Bell Labs that started development in 1969. Linux is Unix-like but not directly based on it, so naturally there's some similarities but there are many more differences.<br><br>These days, Unix itself isn't in development anymore, but several Unix-based operating systems are. FreeBSD, macOS, and Solaris are just a few examples. FreeBSD and other BSD operating systems can be used by beginners, but software compatibility and availability is much more limited compared to Linux.</p>
+				<p>FreeBSD is NOT Linux, but I'm putting it here to avoid confusion because some people think it is. It's actually based on Unix, which is a much older OS made by Bell Labs that started development in 1969. Linux is Unix-like but not directly based on it, so naturally there are some similarities but there are many more differences.<br><br>These days, Unix itself isn't in development anymore, but several Unix-based operating systems are. FreeBSD, macOS, and Solaris are just a few examples. FreeBSD and other BSD operating systems can be used by beginners, but software compatibility and availability is much more limited compared to Linux.</p>
 			</div>
 
 			<h1 id="installinglinux">Installing Linux</h1>
 			<p>Now that you've picked a distro, it's time to install it! Installing a beginner-friendly distro is pretty straightforward - just follow the instructions it gives you as you go. What isn't always straightforward is actually getting Linux to boot. Many distros just give you the ISO file and don't explain what you're supposed to do with it, so that's what this section will be about.</p>
-			<p>There's three things you're going to need to get Linux to boot: a USB drive large enough for your distro; a working Windows, Linux, or macOS PC; and <a href="https://etcher.balena.io/">balenaEtcher</a> installed on that PC. (Just be aware that balenaEtcher has some <a href="https://tails.net/news/rufus/">minor privacy issues</a> despite being open source. If you're familiar with alternatives such as Raspberry Pi Imager or Rufus, I would use one of those instead.) Once you have all of that, follow these steps:</p>
+			<p>There are three things you're going to need to get Linux to boot: a USB drive large enough for your distro; a working Windows, Linux, or macOS PC; and <a href="https://etcher.balena.io/">balenaEtcher</a> installed on that PC. Once you have all of that, follow these steps:</p>
 			<ol>
 				<li>Plug in the USB and open balenaEtcher.</li>
 				<li>Select the ISO file you downloaded from the website of the distro you want to use.</li>
