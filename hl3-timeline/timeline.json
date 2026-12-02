@@ -1392,5 +1392,12 @@
 		"info": "A datamine of a recent Dota 2 update reveals more engine-level changes that are likely related to HLX. These include a level streaming system to keep loading screens to a minimum, updates to the singleplayer save system, choreography scene support for the visual scripting system, a fourth difficulty level below easy, and the ability for entities to take control of the player's camera. Tyler McVicker once again reiterates that it will not be announced at The Game Awards.",
 		"url": "https://youtu.be/Hlad3om-y7Y",
 		"type": 1
+	},
+	{
+		"title": "More Screenshots Posted From 2011-era Half-Life 3",
+		"date": "December 1, 2026",
+		"info": "A user in the Valve Cut Content Discord server posts five screenshots that supposedly show a finished map from the 2011-era Half-Life 3. While there is currently no way to 100% confirm their legitimacy, the leaker has posted legit things in the past. Tyler McVicker was streaming at the time the images were posted. He stated on stream that he believes they are legit, and that the map was compiled to run in Half-Life: Alyx. This would explain why the lighting looks unusually good for 2011.",
+		"url": "https://community.lambdageneration.com/valve/post/dmsdkfsejbc",
+		"type": 2
 	}
 ]
