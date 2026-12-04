@@ -1001,7 +1001,7 @@
 		"type": 1
 	},
 	{
-		"title": "Two Big Announcments Will be at the Game Awards",
+		"title": "Two Big Announcements Will be at the Game Awards",
 		"date": "December 10, 2024",
 		"info": "In a live podcast with Kinda Funny Games, game journalist Jason Schreier states that there will be two big announcements at the upcoming Game Awards. Fans speculate that one of these could be Half-Life 3. Jason later states that what he said was just a guess and was not based on any insider info, which left many people skeptical.",
 		"url": "https://youtu.be/j8_XQdX8cEE?t=2031",
@@ -1396,8 +1396,15 @@
 	{
 		"title": "More Screenshots Posted From 2011-era Half-Life 3",
 		"date": "December 1, 2026",
-		"info": "A user in the Valve Cut Content Discord server posts five screenshots that supposedly show a finished map from the 2011-era Half-Life 3. While there is currently no way to 100% confirm their legitimacy, the leaker has posted legit things in the past. Tyler McVicker was streaming at the time the images were posted. He stated on stream that he believes they are legit, and that the map was compiled to run in Half-Life: Alyx. This would explain why the lighting looks unusually good for 2011.",
+		"info": "A user in the Valve Cut Content Discord server posts five screenshots that supposedly show a finished map from the 2011-era Half-Life 3. While there is currently no way to 100% confirm their legitimacy, the leaker has posted legit things in the past. Tyler McVicker, who was streaming at the time the images were posted, stated that he believes they are legit, and that the leaker recompiled the map for Half-Life: Alyx. This would explain why the lighting looks unusually good for 2011.",
 		"url": "https://community.lambdageneration.com/valve/post/dmsdkfsejbc",
 		"type": 2
+	},
+	{
+		"title": "More HLX Info Found in Dota 2 Update",
+		"date": "December 3, 2026",
+		"info": "A datamine of a recent Dota 2 update reveals strings that are likely related to HLX gameplay, including the ability to freeze time, physics impact damage, and a weather system with rain and snow accumulation.",
+		"url": "https://x.com/gabefollower/status/2128328706032624046",
+		"type": 1
 	}
 ]
