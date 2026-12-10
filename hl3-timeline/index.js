@@ -33,40 +33,68 @@ function ShowTimeline( filter ) {
 		if ( filter != null && filter != t.type ) {
 			continue;
 		}
+
+		// <div class="event">
 		var event = document.createElement( "div" );
 		event.className = "event"
+
+		// <div class="dot">
 		var dot = document.createElement( "div" );
 		dot.className = "dot";
 		event.append( dot );
+		// </div>
+
+		// <div class="eventBox">
 		var eventBox = document.createElement( "div" );
 		eventBox.className = "eventBox";
+
+		// <a class="link" href=t.url target="_blank" rel="noopener noreferrer">
+		var link = document.createElement( "a" );
+		link.className = "link"
+		link.href = t.url;
+		link.target = "_blank";
+		link.rel = "noopener noreferrer";
+
+		// <div class="header">
 		var header = document.createElement( "div" );
 		header.className = "header";
+
+		// <span class="type">infoTypes[t.type]
 		var type = document.createElement( "span" );
 		type.className = "type";
 		type.innerText = infoTypes[t.type];
 		type.setAttribute( "data-type", infoTypes[t.type] );
 		header.append( type );
+		// </span>
+
+		// <span class="date">t.date
 		var date = document.createElement( "span" );
 		date.className = "date";
 		date.innerText = t.date;
 		header.append( date );
-		eventBox.append( header );
+		link.append( header );
+		// </span>
+		// </div>
+
+		// <h4>t.title
 		var title = document.createElement( "h4" );
-		var link = document.createElement( "a" );
-		link.className = "title";
-		link.href = t.url;
-		link.target = "_blank";
-		link.rel = "noopener noreferrer";
-		link.innerText = t.title;
-		title.append( link );
-		eventBox.append( title );
+		title.className = "title"
+		title.innerText = t.title
+		link.append( title );
+		// </h4>
+
+		// <p class="desc">t.info
 		var info = document.createElement( "p" );
 		info.className = "desc";
 		info.innerText = t.info;
-		eventBox.append( info );
+		link.append( info );
+		eventBox.append( link );
 		event.append( eventBox );
 		container.append( event );
+		// </p>
+		// </div>
+		// </a>
+		// </div>
 
 		if ( t.date != lastDate && lastDate != "" ) {
 			right = !right;
