@@ -4,12 +4,16 @@
 
 body {
 	background-image: url( "background.jpg" );
+	margin: 0;
+	padding: 0;
 }
 
 h1 {
 	color: var( --orange );
-	text-shadow: 1px 1px 10px var( --orange );
+	text-shadow: 1px 1px 6px var( --orange );
 	font-size: 50px;
+	margin-top: 0;
+	padding-top: 20px;
 }
 
 h3 {
@@ -27,7 +31,6 @@ input {
 .main {
 	background-color: rgba( 0, 0, 0, 0.6 );
 	backdrop-filter: blur( 3px );
-	border-radius: 30px;
 	margin: auto;
 	width: 70vw;
 	max-width: 1600px;
@@ -165,7 +168,7 @@ input {
 	top: -30px;
 	text-transform: none;
 	border: 2px solid white;
-	width: 35%;
+	width: 80%;
 }
 .type:hover::before {
 	visibility: visible;
@@ -193,7 +196,7 @@ input {
 	justify-content: center;
 	width: 50rem;
 	margin: auto;
-	margin-bottom: 50px;
+	padding-bottom: 30px;
 	gap: 1rem;
 }
 
