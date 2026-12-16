@@ -9,7 +9,7 @@
 	<body>
 		<div class="main">
 			<h1>Switching to Linux</h1>
-			<h3 style="text-align:center">By <a href="https://github.com/LambdaGaming">OPGman<br></a>Published on June 12, 2024<br>Last updated on December 6, 2026</h3>
+			<h3 style="text-align:center">By <a href="https://github.com/LambdaGaming">OPGman<br></a>Published on June 12, 2024<br>Last updated on December 15, 2026</h3>
 			<h2>Table of Contents</h2>
 			<div class="toc">
 				<ol>
@@ -50,7 +50,7 @@
 			<ul>
 				<li>Linux is <b>NOT</b> perfect. Don't go into it thinking that it's going to work flawlessly and do everything better than Windows. This type of mindset is unrealistic and tends to cause people to stay on Windows out of frustration or disappointment. You don't need to be extremely tech-savvy to use Linux, but you do need to have realistic expectations, patience, and a willingness to learn.</li>
 				<li>This guide is mainly designed for Windows users. While macOS is mentioned occasionally throughout the guide, it's not popular enough in the home user space to justify covering it as extensively as Windows.</li>
-				<li>This guide contains a mix of my own experiences and factual information with citations. While I aim to make the information in this guide 100% accurate and easily verifiable, some information could be wrong or might lack proper citations. If you find any problems or have suggestions to add or change something, feel free to create an issue on <a href="https://github.com/LambdaGaming/guides">GitHub.</a></li>
+				<li>This guide was <b>not</b> written using any sort of AI assistance; it contains a mix of my own experiences and researched information with citations. While I aim to make the information in this guide 100% accurate and easily verifiable, some information could be wrong or might lack proper citations. If you find any problems or have suggestions to add or change something, feel free to create an issue on <a href="https://github.com/LambdaGaming/guides">GitHub.</a></li>
 			</ul></p>
 			<h1 id="why">Why Linux?</h1>
 			<h2 id="privacy">Privacy</h2>
@@ -131,7 +131,7 @@
 			<h3>Drive Encryption</h3>
 			<p>Some distros give you the option to encrypt your home folder and/or entire drive. I personally don't recommend it unless you're using a laptop that you travel with, or live in an area where burglaries and thefts are common. It can cause issues with certain programs (including Steam) and slow down older systems. It also makes data recovery in the event of a drive failure much more difficult.</p>
 			<h3>Risks</h3>
-			<p>Contrary to popular belief, Linux is not fully secure. There are certain factors that could make your system less secure compared to Windows. For example, many Linux distros don't come with a firewall installed or enabled by default. You can certainly install a firewall yourself, though. I recommend <a href="https://itsfoss.com/set-up-firewall-gufw/">GUFW</a> for most people and <a href="https://github.com/evilsocket/opensnitch">OpenSnitch</a> if you need to manage specific connections. Having a firewall isn't absolutely necessary, but it's good to have that extra layer of security.</p>
+			<p>Contrary to popular belief, Linux is not fully secure. There are certain factors that could make your system less secure compared to Windows. For example, many Linux distros don't come with a firewall installed or enabled by default. You can certainly install a firewall yourself, though. I recommend <a href="https://itsfoss.com/set-up-firewall-gufw/">GUFW</a> for most people and <a href="https://github.com/evilsocket/opensnitch">OpenSnitch</a> if you need to manage specific connections. Having a firewall isn't absolutely necessary for most people, but it's good to have that extra layer of security.</p>
 			<p>There are also additional risks introduced when Wine is installed on your system. As Wine continues to evolve, more and more Windows programs have the ability to run out of the box on Linux, and running programs through Wine bypasses the file system's executable permissions. Neither Linux nor Wine come with any sort of anti-virus, so there isn't a system in place to scan programs and files for malware. This isn't meant to scare you out of using Wine; it's a very useful tool that I highly recommend, but you need to be careful about what you run with it.</p>
 
 			<h2 id="graphics">Graphics</h2>
@@ -144,8 +144,8 @@
 
 			<h2 id="software">Software Management</h2>
 			<hr>
-			<p>One of the biggest differences between Windows and Linux is how software is installed. Every Linux distro comes with a program called a package manager, which are CLI (and sometimes also GUI) tools that are used to install, modify, update, and remove software. These software packages can be regular apps, system files, drivers, libraries, plugins, and more. When you want to install something, you will either type a command into the terminal or search for the program in your distro's GUI software manager and click install, similar to how the Microsoft Store works. Certain package managers will also let you install programs from a previously downloaded file, like how .exe and .msi files work on Windows. For example, Debian and Ubuntu-based distros will typically let you install programs from .deb files, and Fedora-based distros use .rpm files.</p>
-			<p>Many package managers are also capable of automatically checking for updates and notifying you if any are available. Unlike Windows, they will never automatically download or install updates without your knowledge or permission. They will also allow you to update specific packages while holding the rest back, if needed. A common misconception is that Linux never requires a restart after updating system files. While this might be true in some enterprise environments, home users absolutely do need to restart for updated system files to take effect.</p>
+			<p>One of the biggest differences between Windows and Linux is how software is installed. Every Linux distro comes with a program called a package manager, which are tools that are used to install, modify, update, and remove software. These software packages can be regular apps, system files, drivers, libraries, plugins, and more. When you want to install something, you will either type a command into the terminal or search for the program in your distro's GUI software manager and click install, similar to how the Microsoft Store works. Certain package managers will also let you install programs from a previously downloaded file, like how .exe and .msi files work on Windows. For example, Debian and Ubuntu-based distros will typically let you install programs from .deb files, and Fedora-based distros use .rpm files.</p>
+			<p>Many package managers are also capable of automatically checking for updates and notifying you if any are available. Unlike Windows, they will never automatically download or install updates without your knowledge or permission. A common misconception is that Linux never requires a restart after updating system files. While this might be true in some enterprise environments, home users absolutely do need to restart for updated system files to take effect.</p>
 			<p>Where do these packages come from though? Who maintains them? When a program is downloaded through a package manager, it comes from a file server called a repository, or repo for short. These repos are typically hosted and maintained by the distro maintainer. Many distros offer multiple repos that hold different types of software, such as new releases that are being tested for stability. Many different organizations around the world host copies of repos - called mirrors - to ensure everyone has fast and stable access to the repo. Most distros will automatically choose the mirror with the lowest latency to ensure that you have the best possible connection.</p>
 			<p>It is rare, but not unheard of, to need to manually update your mirrors. This can happen if your distro doesn't offer official mirrors, and the one you're using is taken offline for an extended period of time. Most distros provide tools and instructions to do this, but every distro is different so specifics won't be listed here. Just know that it's something you <i>might</i> have to do at some point.</p>
 			<h3>Special Software Packages</h3>
@@ -153,7 +153,7 @@
 			<h4><a href="https://flatpak.org/">Flatpaks</a></h4>
 			<p>Flatpaks run in a partial sandbox, meaning they have limited access to system resources such as the file system, network, and physical devices. This helps with security but it can also cause compatibility issues. Most packages are hosted by Flathub, but the system is decentralized and anyone can host their own repo. The packages hosted by Flathub are verified to be safe, so it is recommended to download from there whenever possible.</p>
 			<h4><a href="https://snapcraft.io/">Snaps</a></h4>
-			<p>Snaps are downloaded from the Snap Store, which is developed and maintained by Canonical, the developer of Ubuntu. They are mostly only seen on Ubuntu-based distros, but you can get them on pretty much any distro with the right package manager. They work similarly to Flatpaks but they support both GUI and CLI programs, are hosted in a centralized repo, and do not run in a sandbox. They are controversial in the Linux community for several reasons, and most enthusiasts will tell you to use Flatpaks instead.</p>
+			<p>Snaps are downloaded from the Snap Store, which is developed and maintained by Canonical, the developer of Ubuntu. They are mostly only seen on Ubuntu-based distros, but you can get them on pretty much any distro with the right package manager. They work similarly to Flatpaks but they support both GUI and CLI programs and are hosted in a centralized repo. They are controversial in the Linux community for several reasons, and most enthusiasts will tell you to use Flatpaks instead whenever possible.</p>
 			<h4><a href="https://appimage.org/">AppImages</a></h4>
 			<p>AppImages are downloaded as single files that can be immediately run without installing, similar to portable .exe files on Windows. They're also capable of updating themselves without root permissions. A lot of open source projects choose to use this format because it doesn't require publishing their app to another website, but the downside is that AppImages cannot be verified as safe. It can also be tricky to make firewall rules for AppImages since the executable gets extracted to a temporary location every time the program opens.</p>
 
@@ -204,193 +204,193 @@
 						<td>Adobe Acrobat</td>
 						<td>No</td>
 						<td>Firefox, LibreOffice Draw, Okular, Stirling PDF</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Adobe Photoshop / Illustrator</td>
 						<td>Yes (Wine)</td>
 						<td>GIMP, Krita, Inkscape</td>
-						<td>Older versions that predate Creative Cloud will likely work better. Requires Wine 11.4 or newer to be able to install.</td>
+						<td class="notes">Older versions that predate Creative Cloud will likely work better. Requires Wine 11.4 or newer to be able to install.</td>
 					</tr>
 					<tr>
 						<td>Audacity</td>
 						<td>Yes (Native)</td>
 						<td>Ardour</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Core Temp / GPU-Z / HWiNFO</td>
 						<td>No</td>
 						<td>btop++, CPU-X</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>EA App</td>
 						<td>Yes (Lutris, Bottles, Wine)</td>
 						<td>N/A</td>
-						<td>Doesn't need manually installed for Steam games.</td>
+						<td class="notes">Doesn't need manually installed for Steam games.</td>
 					</tr>
 					<tr>
 						<td>Epic Games Launcher</td>
 						<td>Yes (Native)</td>
 						<td>Heroic Games Launcher</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Fortnite</td>
 						<td>Yes (Proton)</td>
 						<td>N/A</td>
-						<td>Requires a PC and distro that are compatible with Easy Anti-Cheat V2.</td>
+						<td class="notes">Requires a PC and distro that are compatible with Easy Anti-Cheat V2.</td>
 					</tr>
 					<tr>
 						<td>Google Chrome / Chromium Browser</td>
 						<td>Yes (Native)</td>
 						<td>Brave Origin, Ungoogled Chromium</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>HxD / WinHex</td>
 						<td>Yes (Wine)</td>
 						<td>Okteta</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Logitech GHub</td>
 						<td>No</td>
 						<td>OpenRGB (For device lighting controls)</td>
-						<td>Installing drivers for Logitech peripherals isn't necessary; Linux supports them out of the box.</td>
+						<td class="notes">Installing drivers for Logitech peripherals isn't necessary; Linux supports them out of the box.</td>
 					</tr>
 					<tr>
 						<td>Macrium Reflect & other disk cloning apps</td>
 						<td>No</td>
 						<td>CloneZilla, dd command</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Microsoft Edge</td>
 						<td>Yes (Native)</td>
 						<td>Brave Origin, Ungoogled Chromium</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Microsoft Office / Office 365</td>
 						<td>No</td>
 						<td>LibreOffice, OpenOffice, ArtCraft</td>
-						<td>Older versions that predate Office 365 will likely work with Wine.</td>
+						<td class="notes">Older versions that predate Office 365 will likely work with Wine.</td>
 					</tr>
 					<tr>
 						<td>Microsoft Store</td>
 						<td>No</td>
 						<td>Nexus Launcher</td>
-						<td>Alternative is for games only and may not work for all titles.</td>
+						<td class="notes">Alternative is for games only and may not work for all titles.</td>
 					</tr>
 					<tr>
 						<td>Mozilla Firefox</td>
 						<td>Yes (Native)</td>
 						<td>LibreWolf, Floorp, Waterfox, Zen Browser</td>
-						<td>Firefox comes pre-installed with most distros.</td>
+						<td class="notes">Firefox comes pre-installed with most distros.</td>
 					</tr>
 					<tr>
 						<td>Notepad++</td>
 						<td>Yes (Wine)</td>
 						<td>Kate, Nano, Vim</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Nvidia Control Panel / GeForce Experience</td>
 						<td>No</td>
 						<td>N/A</td>
-						<td>Control Panel technically exists on Linux but it's extremely barebones. Driver updates are handled by your software manager so you don't have to worry about that.</td>
+						<td class="notes">Control Panel technically exists on Linux but it's extremely barebones. Driver updates are handled by your software manager so you don't have to worry about that.</td>
 					</tr>
 					<tr>
 						<td>Nvidia GeForce NOW</td>
 						<td>Yes (Native)</td>
 						<td>N/A</td>
-						<td>Nvidia recommends running this app on X11 rather than Wayland, though it's currently unknown how badly it runs on Wayland.</td>
+						<td class="notes">Nvidia recommends running this app on X11 rather than Wayland, though it's currently unknown how badly it runs on Wayland.</td>
 					</tr>
 					<tr>
 						<td>Nvidia Shadowplay</td>
 						<td>No</td>
 						<td>GPU Screen Recorder, Steam, OBS Studio</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Razer Synapse</td>
 						<td>No</td>
 						<td>OpenRGB, OpenRazer</td>
-						<td>Alternatives lack a lot of features and support for certain devices.</td>
+						<td class="notes">Alternatives lack a lot of features and support for certain devices.</td>
 					</tr>
 					<tr>
 						<td>Rufus</td>
 						<td>No</td>
 						<td>BalenaEtcher, Raspberry Pi Imager, KDE ISO Image Writer</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Spotify</td>
 						<td>Yes (Native)</td>
 						<td>N/A</td>
-						<td>SpotX is also available for Linux via <a href="https://github.com/SpotX-Official/SpotX-Bash">SpotX-Bash.</a></td>
+						<td class="notes">SpotX is also available for Linux via <a href="https://github.com/SpotX-Official/SpotX-Bash">SpotX-Bash.</a></td>
 					</tr>
 					<tr>
 						<td>Ubisoft Connect</td>
 						<td>Yes (Lutris, Bottles, Wine)</td>
 						<td>N/A</td>
-						<td>Doesn't need manual installation for Steam games.</td>
+						<td class="notes">Doesn't need manual installation for Steam games.</td>
 					</tr>
 					<tr>
 						<td>Valve Hammer Editor (and other Source SDK tools)</td>
 						<td>Yes (Wine, Proton GE)</td>
 						<td>N/A</td>
-						<td>Requires Wine/Proton GE 9.0+, but 11.0+ is recommended.</td>
+						<td class="notes">Requires Wine/Proton GE 9.0+, but 11.0+ is recommended.</td>
 					</tr>
 					<tr>
 						<td>Visual Studio</td>
 						<td>No</td>
 						<td>VSCode, Android Studio, Apache NetBeans, JetBrains CLion, Code::Blocks, Eclipse, Qt Creator</td>
-						<td>Runs fine in a Windows virtual machine. Alternatives offer similar features but none of them are full replacements.</td>
+						<td class="notes">Runs fine in a Windows virtual machine. Alternatives offer similar features but none of them are full replacements.</td>
 					</tr>
 					<tr>
 						<td>VSCode</td>
 						<td>Yes (Native)</td>
 						<td>Kate</td>
-						<td>VSCodium is the recommended version to use as it removes Microsoft's branding and telemetry.</td>
+						<td class="notes">VSCodium is the recommended version to use as it removes Microsoft's branding and telemetry.</td>
 					</tr>
 					<tr>
 						<td>Vortex Mod Manager</td>
 						<td>Yes (Wine, Proton GE)</td>
 						<td>N/A</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>WinDirStat / WizTree</td>
 						<td>Partially (Wine)</td>
 						<td>Disk Usage Analyser, Filelight</td>
-						<td>They technically work but they're slow and clunky. Using a native alternative would be better.</td>
+						<td class="notes">They technically work but they're slow and clunky. Using a native alternative would be better.</td>
 					</tr>
 					<tr>
 						<td>Windows Media Player</td>
 						<td>No</td>
 						<td>VLC, MPV Player, Celluloid, SMPlayer, GNOME Videos, Haruna Video Player</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>WinSCP</td>
 						<td>No</td>
 						<td>FileZilla</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 					<tr>
 						<td>Xbox Game Bar</td>
 						<td>No</td>
 						<td>GPU Screen Recorder, OBS Studio, Steam (For game recording); btop++, CPU-X (For hardware stats)</td>
-						<td>No alternatives exist for the Xbox social features.</td>
+						<td class="notes">No alternatives exist for the Xbox social features.</td>
 					</tr>
 					<tr>
 						<td>Xbox Game Pass</td>
 						<td>No</td>
 						<td>Xodus</td>
-						<td></td>
+						<td class="notes"></td>
 					</tr>
 				</table>
 			</div>
@@ -402,239 +402,450 @@
 			<h1 id="choosing">Choosing a Distro</h1>
 			<p>Now that you've learned about the basics of Linux, it's time to choose a distro! Below is a list of every popular distro, ranked from most beginner-friendly to least. If you don't feel like reading through the whole list and want to jump in right away, go with <a href="https://www.linuxmint.com/">Mint</a>. It's a stable general-purpose OS with a clean and minimalist desktop environment that'll feel familiar if you're coming from Windows. You can always live boot or dual boot before fully committing to a distro, so if you don't like it you can just try another one.</p>
 			<p>If you're interested in seeing what's out there and what the differences are between popular distros, you can continue reading through this section. Just note that super niche or obscure distros won't be covered here. Anything that isn't already popular isn't worth using for most people, since you're much more likely to run into problems regarding usability, stability, software availability, and documentation.</p>
-			<p>If you're using a PC that has both an integrated GPU and dedicated GPU (such as a gaming laptop), there are only two distros that will automatically run programs with the dedicated GPU when needed: Mint and CachyOS. Every other distro will need some manual tweaking to get that feature working.</p>
+			<p>The beginner friendliness rating is determined by how many beginner-friendly features each distro has:</p>
+			<ol>
+				<li>Distro includes at least two security features that are enabled or ready to use by default. These can include but are not limited to: A firewall, an anti-virus, file system snapshots, sandboxing, per-app permission controls, drive encryption, and a hardened kernel.</li>
+				<li>A starter guide is available and covers the basics of the distro, including the desktop environment, package manager, and personalization features. 0.5 points if the guide is missing one of the three basics. 0 points if the only guide available is an unmodified version of the one that comes with the desktop environment, such as the KDE Plasma welcome app.</li>
+				<li>Distro is intended to be installed through a GUI (graphical user interface). 0.5 points if it's a TUI (terminal user interface), and 0 points if it's a CLI (command line interface).</li>
+				<li>Installer offers at least one desktop environment where the task bar and start menu are very similar in look and functionality to Windows 10 or 11. 0.5 points if the DE doesn't have these features by default but they can be easily enabled.</li>
+				<li>Distro includes a pre-configured GUI package manager by default.</li>
+				<li>Package manager or updater app supports enabling automatic and unattended updates.</li>
+				<li>Distro supports upgrading to new major releases. 0.5 points if the upgrade can only be done through the terminal. Rolling and semi-rolling release distros get a point for not needing upgrades.</li>
+				<li>Distro allows you to install proprietary apps and drivers without any additional setup.</li>
+				<li>Official website is easy to navigate and doesn't try to trick the user or ask them for information. If it takes 3 clicks or less to download the ISO, it's considered easy to navigate.</li>
+				<li>Distro doesn't have any quirks that could frequently hinder its usability. This includes but is not limited to: Needlessly delayed package updates, frequent outages of website or official mirrors, and broken or buggy packages regularly pushed to stable repos.</li>
+			</ol>
 
 			<button id="DistroListButton" onclick="ToggleVis('DistroList')">Show Distro List</button>
 			<div id="DistroList" class="hidden">
-				<h3><a href="https://www.linuxmint.com/">Mint</a></h3>
+				<h3 class="distro"><a href="https://www.linuxmint.com/">Mint</a></h3>
 				<p>Mint is an excellent general-purpose OS that comes with a wide variety of software pre-installed. The Cinnamon DE feels similar to Windows while also being lightweight and minimalistic. While the personalization options aren't as in-depth as you might expect, it's a solid choice for casual users.</p>
 				<ul>
-					<li>Beginner friendliness: 10/10</li>
-					<li>Includes starter guide: Yes (After installing)</li>
-					<li>Includes GUI software manager: Yes</li>
+					<li class="rating" onclick="ToggleVis('MintRating')">Beginner friendliness: 10/10</li>
+					<div id="MintRating" class="hidden">
+						<ol>
+							<li>✔️ Offers a pre-configured firewall and file system snapshots, and supports secure boot</li>
+							<li>✔️ Basic starter guide is available at login, and more in-depth guides are available online</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Cinnamon is the primary DE available and works out of the box</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>✔️ Supports upgrading to new releases through a GUI</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: Ubuntu</li>
-					<li>Default desktop environments: Cinnamon, Xfce, MATE</li>
+					<li>Available desktop environments: Cinnamon, Xfce, MATE</li>
 					<li>Release type: Periodical. Every 6 months for minor versions; Roughly every 2 years for major versions</li>
 					<li>Maintainer: Linux Mint Team (Self-organized, non-profit group of hobbyists)</li>
 				</ul>
-				<img src="mint.png">
-				
-				<h3><a href="https://zorin.com/">Zorin OS</a></h3>
-				<p>Zorin OS is a very simple OS that is designed for beginners who are coming from Windows. It comes with a lot of generic programs pre-installed and provides a UI layout that is familiar and easy to navigate, making it ideal for people who don't have the knowledge or interest in tinkering with their OS. It loses a point because the website neglects (likely intentionally) to inform people that the professional-grade software included with the pro version is all open source and can be downloaded for free on other platforms. The only exclusive things you're paying for with the pro version are the extra desktop environments and technical support.</p>
+
+				<h3 class="distro"><a href="https://bazzite.gg/">Bazzite</a></h3>
+				<p>Bazzite is an immutable, gaming-focused distro that comes with a handful of gaming-related software pre-installed. This software includes but is not limited to Steam, Lutris, ProtonPlus, Protontricks, Distrobox, and Waydroid. There are also extra drivers and tweaks included to ensure maximum compatibility out of the box. Programs are mainly installed as Flatpaks, so it might be difficult for beginners to install non-Flatpak software. Since the distro is immutable, much of the core system is read-only and cannot be easily modified, but it also results in a more secure and stable OS.</p>
 				<ul>
-					<li>Beginner friendliness: 9/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: Yes</li>
+					<li class="rating" onclick="ToggleVis('BazziteRating')">Beginner friendliness: 9/10</li>
+					<div id="BazziteRating" class="hidden">
+						<ol>
+							<li>✔️ Offers drive encryption and file system backups, all apps are pre-installed as sandboxed Flatpaks, and distro is immutable and supports secure boot</li>
+							<li>✔️ Starter guide is available at login and covers all the basics</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Offers KDE Plasma as a desktop environment</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>✔️ Uses semi-rolling releases that upgrade automatically</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>❌ The immutable nature of the distro, and the fact that everything is installed as a Flatpak, could make it harder to perform certain tasks or run certain programs, especially if they're not gaming-related</li>
+						</ol>
+					</div>
+					<li>Base distro: Fedora</li>
+					<li>Available desktop environments: GNOME, KDE Plasma</li>
+					<li>Release type: Semi-Rolling</li>
+					<li>Maintainer: Universal Blue (Self-organized, non-profit group of hobbyists)</li>
+				</ul>
+				
+				<h3 class="distro"><a href="https://zorin.com/">Zorin OS</a></h3>
+				<p>Zorin OS is a very simple OS that is designed for beginners who are coming from Windows. It comes with a lot of generic programs pre-installed and provides a UI layout that is familiar and easy to navigate, making it ideal for people who don't have the knowledge or interest in tinkering with their OS.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('ZorinRating')">Beginner friendliness: 9/10</li>
+					<div id="ZorinRating" class="hidden">
+						<ol>
+							<li>✔️ Offers a pre-configured firewall and drive encryption, and supports secure boot</li>
+							<li>✔️ Starter guide is available at login and covers all the basics</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Multiple Windows-like, GNOME-based desktop environments are included</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>✔️ Supports upgrading to new releases through a GUI</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>❌ Website is intentionally vague and misleading about their pro version, and also asks for your email</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: Ubuntu</li>
-					<li>Default desktop environment: Customized GNOME (multiple variants available, some locked behind pro version)</li>
+					<li>Available desktop environments: Several custom GNOME variants (some are locked behind pro version)</li>
 					<li>Release type: Irregular</li>
 					<li>Maintainer: Zorin OS Technologies Limited (Irish for-profit company)</li>
 				</ul>
-				<img src="zorin.png">
-	
-				<h3><a href="https://elementary.io">elementary OS</a></h3>
-				<p>Elementary OS is another very basic OS, though this one is catered toward macOS users. It comes with a lot of basic but useful apps, and provides a decent amount of settings. Much like Zorin OS, this is ideal for those who are not technically inclined and only need basic functionality. It loses a point because the website tries to trick you into paying for it. You can get it for free by entering 0 for the price.</p>
-				<ul>
-					<li>Beginner friendliness: 9/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Ubuntu</li>
-					<li>Default desktop environment: Pantheon</li>
-					<li>Release type: Irregular</li>
-					<li>Maintainer: Elementary Inc. (American for-profit corporation)</li>
-				</ul>
-				<img src="elementary.png">
 
-				<h3><a href="https://cachyos.org/">CachyOS</a></h3>
-				<p>CachyOS is an Arch-based distro that uses a customized kernel optimized for maximum performance, particularly in gaming. It contains many configurations and pre-installed apps that make it easy for beginners to use, but it also doesn't hold your hand in the same way that Bazzite or other immutable distros do. It's currently the most popular gaming distro according to the Steam hardware survey, and it's also one of the few distros that provide an easy way to enable support for Easy Anti-Cheat V2.</p>
-				<ul>
-					<li>Beginner friendliness: 8/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Arch</li>
-					<li>Default desktop environments: KDE Plasma, GNOME, XFCE, Budgie, Cinnamon, COSMIC, LXDE, LXQt, MATE, UKUI</li>
-					<li>Release type: Rolling</li>
-					<li>Maintainer: CachyOS Team (Self-organized, non-profit group of hobbyists)</li>
-				</ul>
-				<img src="cachy.png">
-
-				<h3><a href="https://ubuntu.com/download/desktop">Ubuntu</a></h3>
+				<h3 class="distro"><a href="https://ubuntu.com/download/desktop">Ubuntu</a></h3>
 				<p>Ubuntu is another general-purpose OS. It comes with a small amount of software, mainly tailored for office use. The DE is more similar to macOS than Windows. Overall it's simple but robust, which is why it's used as a base for so many other distros. Just note that if you want a different desktop environment, you'll need to get Lubuntu (Lxqt), Kubuntu (KDE Plasma), or Xubuntu (Xfce), which are different distros not directly associated with Ubuntu or each other.</p>
 				<ul>
-					<li>Beginner friendliness: 8/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: Yes</li>
+					<li class="rating" onclick="ToggleVis('UbuntuRating')">Beginner friendliness: 8.5/10</li>
+					<div id="UbuntuRating" class="hidden">
+						<ol>
+							<li>✔️ Offers drive encryption, supports secure boot, and many apps are pre-installed as sandboxed Snap packages</li>
+							<li>✔️ Starter guide is available at login and covers all the basics</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>❌ Only comes with GNOME, which cannot be easily customized to make it more Windows-like</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>〰️ Supports automatic, unattended updates only for security updates and Snap packages by default</li>
+							<li>✔️ Supports upgrading to new releases through a GUI</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: Debian</li>
-					<li>Default desktop environment: GNOME</li>
+					<li>Available desktop environments: GNOME</li>
 					<li>Release type: Periodical, every 6 months</li>
 					<li>Maintainer: Canonical Ltd. (English for-profit company)</li>
 				</ul>
-				<img src="ubuntu.png">
 
-				<h3><a href="https://bazzite.gg/">Bazzite</a></h3>
-				<p>Bazzite is an immutable, gaming-focused distro that comes with a handful of gaming-related software pre-installed. This software includes but is not limited to Steam, Lutris, ProtonPlus, Protontricks, Distrobox, and Waydroid. There are also extra drivers and tweaks included to ensure maximum compatibility out of the box. Programs are mainly installed as Flatpaks, so it might be difficult for beginners to install non-Flatpak software. Since the distro is immutable, much of the core system is read-only and cannot be easily modified, but it also results in a more secure and stable OS.</p>
+				<h3 class="distro"><a href="https://cachyos.org/">CachyOS</a></h3>
+				<p>CachyOS is an Arch-based distro that uses a customized kernel optimized for maximum performance, particularly in gaming. It contains many configurations and pre-installed apps that make it easy for beginners to use, but it also doesn't hold your hand in the same way that Bazzite or other immutable distros do. It's currently the most popular gaming distro according to the Steam hardware survey, and it's also one of the few distros that provide an easy way to enable support for Easy Anti-Cheat V2.</p>
 				<ul>
-					<li>Beginner friendliness: 7/10</li>
-					<li>Includes starter guide: Yes (Online only)</li>
-					<li>Includes GUI software manager: Yes (Flatpak only)</li>
-					<li>Base distro: Fedora</li>
-					<li>Default desktop environments: GNOME, KDE Plasma</li>
-					<li>Release type: Irregular</li>
-					<li>Maintainer: Universal Blue (Self-organized, non-profit group of hobbyists)</li>
-				</ul>
-				<img src="bazzite.png">
-
-				<h3><a href="https://pop.system76.com/">Pop!_OS</a></h3>
-				<p>Pop!_OS is like a more specialized Ubuntu. It's tailored for power users who do a variety of tasks such as programming, gaming, and creative works. It has it's own highly customizable desktop environment that also supports tiling.</p>
-				<ul>
-					<li>Beginner friendliness: 7/10</li>
-					<li>Includes starter guide: No</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Ubuntu</li>
-					<li>Default desktop environment: COSMIC</li>
-					<li>Release type: Periodical, roughly every 6-8 months</li>
-					<li>Maintainer: System76, Inc (American for-profit corporation)</li>
-				</ul>
-				<img src="pop.png">
-
-				<h3><a href="https://nobaraproject.org/">Nobara</a></h3>
-				<p>Nobara is an improved version of Fedora with quality of life features added. Most notably, it allows users to easily install proprietary software. It's tailored for gaming but it's not as gaming-focused as Bazzite. It was created by GloriousEggroll, who also created Proton GE.</p>
-				<ul>
-					<li>Beginner friendliness: 6/10</li>
-					<li>Includes starter guide: Yes (Online only)</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Fedora</li>
-					<li>Default desktop environments: KDE Plasma (Nobara theme), KDE Plasma (Default theme), KDE Plasma (Steam Deck theme), GNOME</li>
-					<li>Release type: Irregular</li>
-					<li>Maintainer: Nobara Project (Self-organized, non-profit group of hobbyists)</li>
-				</ul>
-				<img src="nobara.png">
-
-				<h3><a href="https://www.debian.org/">Debian</a></h3>
-				<p>Debian is a very old yet stable and robust distro. Software versions are typically held back until it's been verified to not cause bugs or other types of compatibility issues. It offers a wide variety of desktop environments but comes with a minimal amount of software, making it not as straightforward to use as some other distros.</p>
-				<ul>
-					<li>Beginner friendliness: 6/10</li>
-					<li>Includes starter guide: No</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: None</li>
-					<li>Default desktop environments: Cinnamon, GNOME, KDE Plasma, Xfce, LXDE, Lxqt, MATE</li>
-					<li>Release type: Periodical, roughly every 2 years</li>
-					<li>Maintainer: Software in the Public Interest (American non-profit corporation)</li>
-				</ul>
-				<img src="debian.png">
-	
-				<h3><a href="https://fedoraproject.org/workstation/">Fedora</a></h3>
-				<p>Fedora is similar to Ubuntu but with a much larger focus on open source software, privacy, and workloads. It's backed by Red Hat, so some functionalities that are commonly seen in the enterprise ecosystem such as virtual machines and containers are included by default.</p>
-				<ul>
-					<li>Beginner friendliness: 6/10</li>
-					<li>Includes starter guide: Yes (Not very detailed)</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Ubuntu</li>
-					<li>Default desktop environment: GNOME</li>
-					<li>Release type: Periodical, every 6 months</li>
-					<li>Maintainer: Red Hat, LLC (American for-profit company)</li>
-				</ul>
-				<img src="fedora.png">
-	
-				<h3><a href="https://manjaro.org/">Manjaro</a></h3>
-				<p>Manjaro is a controversial and mostly redundant distro. Its software manager tends to be buggy, it unnecessarily delays package updates for up to 3 weeks for the sake of testing packages that don't need tested, it has stability issues with AUR packages (caused by the previous point), and its development team is filled with more drama than usual. So why is it even listed here? Mainly because casual users won't be affected by any of this for the most part. It's still good for dipping your feet into the Arch ecosystem. Just be aware that there are similar distros such as CachyOS and EndeavourOS that might provide a better experience depending on your skill level and use cases.</p>
-				<ul>
-					<li>Beginner friendliness: 5/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: Yes</li>
+					<li class="rating" onclick="ToggleVis('CachyRating')">Beginner friendliness: 8/10</li>
+					<div id="CachyRating" class="hidden">
+						<ol>
+							<li>✔️ Offers a pre-configured firewall and the package manager scans AUR packages</li>
+							<li>❌ Hello app is mostly a helper for advanced features and doesn't cover any of the basics except installing packages</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Offers several Windows-like desktop environments</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: Arch</li>
-					<li>Default desktop environments: KDE Plasma, Xfce, GNOME, Cinnamon</li>
+					<li>Available desktop environments: KDE Plasma, GNOME, XFCE, Budgie, Cinnamon, COSMIC, LXDE, LXQt, MATE, UKUI</li>
 					<li>Release type: Rolling</li>
-					<li>Maintainer: Manjaro GmbH & Co. KG (German for-profit company)</li>
+					<li>Maintainer: CachyOS Team (Self-organized, non-profit group of hobbyists)</li>
 				</ul>
-				<img src="manjaro.png">
 
-				<h3><a href="https://get.opensuse.org/desktop/">openSUSE</a></h3>
-				<p>openSUSE is catered more towards technical people but it's not insanely complex to get into. It offers two separate versions that differ in the way the distro receives updates. Tumbleweed is a rolling release and is always running the newest software, while Leap receives one major update per year and does not constantly push new software versions. Despite being a rolling release distro, Tumbleweed packages are tested to ensure stability, similar to Manjaro but it's actually stable.</p>
-				<ul>
-					<li>Beginner friendliness: 5/10</li>
-					<li>Includes starter guide: Yes (After installing)</li>
-					<li>Includes GUI software manager: Yes</li>
-					<li>Base distro: Debian</li>
-					<li>Default desktop environments: KDE Plasma, GNOME, Xfce</li>
-					<li>Release type: Rolling (Tumbleweed); Periodical, every 12 months (Leap)</li>
-					<li>Maintainer: openSUSE Project (Self-organized, non-profit group of hobbyists)</li>
-				</ul>
-				<img src="opensuse.png">
-	
-				<h3><a href="https://garudalinux.org/editions">Garuda</a></h3>
+				<h3 class="distro"><a href="https://garudalinux.org/editions">Garuda</a></h3>
 				<p>Garuda Linux is a highly customized version of Arch that includes a lot of quality of life features, including a central hub for configuring and maintaining the system. It's similar to Manjaro but it's slightly less intuitive in some areas. It also provides access to a separate version of the AUR called Chaotic AUR, which provides pre-built binary versions of AUR packages and slightly improved security over the regular AUR.</p>
 				<ul>
-					<li>Beginner friendliness: 5/10</li>
-					<li>Includes starter guide: No</li>
-					<li>Includes GUI software manager: Yes</li>
+					<li class="rating" onclick="ToggleVis('GarudaRating')">Beginner friendliness: 8/10</li>
+					<div id="GarudaRating" class="hidden">
+						<ol>
+							<li>〰️ Only offers BTRFS snapshots</li>
+							<li>〰️ Toolbox contains a lot of helpful functions but it's catered toward technical users and doesn't cover personalization</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Offers Cinnamon as a desktop environment</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: Arch</li>
-					<li>Default desktop environments: Mokka (Customized KDE Plasma), Dr460nized (Customized KDE Plasma), GNOME, Cinnamon, Xfce, KDE Plasma, COSMIC</li>
+					<li>Available desktop environments: Mokka (Customized KDE Plasma), Dr460nized (Customized KDE Plasma), GNOME, Cinnamon, Xfce</li>
 					<li>Release type: Rolling</li>
 					<li>Maintainer: Garuda Team (Self-organized, non-profit group of hobbyists)</li>
 				</ul>
-				<img src="garuda.png">
 
-				<h3><a href="https://endeavouros.com/">EndeavourOS</a></h3>
-				<p>EndeavourOS is a somewhat bare bones distro. It comes with a minimal amount of software pre-installed; just a basic desktop with a web browser. It's a good choice for people who want to use Arch without going through the hassle of setting it up. I use this as my daily driver with Manjaro's software manager (pamac) installed from the AUR.</p>
+				<h3 class="distro"><a href="https://nobaraproject.org/">Nobara</a></h3>
+				<p>Nobara is an improved version of Fedora with quality of life features added. Most notably, it allows users to easily install proprietary software. It's tailored for gaming but it's not as gaming-focused as Bazzite. It was created by GloriousEggroll, who also created Proton GE.</p>
 				<ul>
-					<li>Beginner friendliness: 4/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: No</li>
+					<li class="rating" onclick="ToggleVis('NobaraRating')">Beginner friendliness: 8/10</li>
+					<div id="NobaraRating" class="hidden">
+						<ol>
+							<li>✔️ Offers drive encryption and a pre-configured firewall</li>
+							<li>❌ Starter guide only covers the package managers</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Offers two Windows-like desktop environments</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Uses semi-rolling releases that upgrade automatically</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
+					<li>Base distro: Fedora</li>
+					<li>Available desktop environments: KDE Plasma, Tessel, GNOME</li>
+					<li>Release type: Semi-Rolling</li>
+					<li>Maintainer: Nobara Project (Self-organized, non-profit group of hobbyists)</li>
+				</ul>
+
+				<h3 class="distro"><a href="https://pop.system76.com/">Pop!_OS</a></h3>
+				<p>Pop!_OS is like a more specialized Ubuntu. It's tailored for power users who do a variety of tasks such as programming, gaming, and creative works. It has it's own highly customizable desktop environment that also supports tiling.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('PopRating')">Beginner friendliness: 8/10</li>
+					<div id="PopRating" class="hidden">
+						<ol>
+							<li>〰️ Only offers drive encryption</li>
+							<li>❌ No starter guide is available</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>〰️ COSMIC is the only DE available and needs configured to be more Windows-like</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>✔️ Supports upgrading to new releases through a GUI</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
+					<li>Base distro: Ubuntu</li>
+					<li>Available desktop environment: COSMIC</li>
+					<li>Release type: Periodical, roughly every 6-8 months</li>
+					<li>Maintainer: System76, Inc (American for-profit corporation)</li>
+				</ul>
+	
+				<h3 class="distro"><a href="https://elementary.io">elementary OS</a></h3>
+				<p>Elementary OS is another very basic OS, though this one is catered toward macOS users. It comes with a lot of basic but useful apps, and provides a decent amount of settings. Much like Zorin OS, this is ideal for those who are not technically inclined and only need basic functionality.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('ElementaryRating')">Beginner friendliness: 7.5/10</li>
+					<div id="ElementaryRating" class="hidden">
+						<ol>
+							<li>✔️ Offers per-app permissions and drive encryption</li>
+							<li>✔️ Starter guide is available at login and covers all the basics</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>❌ Only one macOS-like desktop environment is included</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>〰️ Upgrading can only be done through the terminal</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>❌ Website tries to get you to pay, but you can enter 0 for the price</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
+					<li>Base distro: Ubuntu</li>
+					<li>Available desktop environments: Pantheon</li>
+					<li>Release type: Irregular</li>
+					<li>Maintainer: Elementary Inc. (American for-profit corporation)</li>
+				</ul>
+
+				<h3 class="distro"><a href="https://endeavouros.com/">EndeavourOS</a></h3>
+				<p>EndeavourOS is a somewhat bare bones distro. It comes with a minimal amount of software pre-installed; just a basic desktop with a web browser. It's a good choice for people who want to use Arch without going through the hassle of setting it up. I use this as my daily driver with the Shelly package manager installed from the AUR.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('EndeavourRating')">Beginner friendliness: 7.5/10</li>
+					<div id="EndeavourRating" class="hidden">
+						<ol>
+							<li>✔️ Offers a pre-configured firewall and disk encryption</li>
+							<li>✔️ Starter guide is available at login and covers all the basics</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Multiple Windows-like desktop environments are available</li>
+							<li>❌ GUI package manager is not included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>〰️ Website is non-predatory but difficult for beginners to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: Arch</li>
-					<li>Default desktop environments: KDE Plasma, Xfce, GNOME, MATE, Cinnamon, Budgie, LXQt, LXDE (Only KDE Plasma if you choose offline installer)</li>
+					<li>Available desktop environments: KDE Plasma, Xfce, GNOME, MATE, Cinnamon, Budgie, LXQt, LXDE (Only KDE Plasma if you choose offline installer)</li>
 					<li>Release type: Rolling</li>
 					<li>Maintainer: EndeavourOS Team (Self-organized, non-profit group of hobbyists)</li>
 				</ul>
-				<img src="endeavour.png">
-	
-				<h3><a href="https://voidlinux.org/">Void</a></h3>
-				<p>Void Linux is a general-purpose, terminal-centric, lightweight distro. It's similar to Manjaro in that it's a rolling release distro that holds package versions back for the sake of stability. Unlike Manjaro however, Void tends to actually be stable. It's mostly intended for people who want a clean, lightweight system that is 100% FOSS.</p>
-				<ul>
-					<li>Beginner friendliness: 4/10</li>
-					<li>Includes starter guide: Yes (Online only)</li>
-					<li>Includes GUI software manager: No</li>
-					<li>Base distro: None</li>
-					<li>Default desktop environment: Xfce</li>
-					<li>Release type: Rolling</li>
-					<li>Maintainer: Void Linux Contributors (Self-organized, non-profit group of hobbyists)</li>
-				</ul>
-				<img src="void.png">
 
-				<h3><a href="https://nixos.org/">NixOS</a></h3>
+				<h3 class="distro"><a href="https://fedoraproject.org/workstation/">Fedora</a></h3>
+				<p>Fedora is similar to Ubuntu but with a much larger focus on open source software and privacy. Packages tend to be updated more often than most other non-rolling release distros, and as such it's often praised for being a good middle ground between Debian and Arch Linux.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('FedoraRating')">Beginner friendliness: 7.5/10</li>
+					<div id="FedoraRating" class="hidden">
+						<ol>
+							<li>✔️ Offers disk encryption, separate atomic versions with additional security features, and supports secure boot</li>
+							<li>❌ Only the default DE starter guide is available</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Multiple Windows-like desktop environments are available (as separate ISOs)</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>✔️ Supports upgrading to new releases through a GUI</li>
+							<li>〰️ Proprietary software can only be installed if that feature is enabled</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>❌ Non-system packages cannot be updated without a reboot if system packages also need updated</li>
+						</ol>
+					</div>
+					<li>Base distro: Ubuntu</li>
+					<li>Available desktop environments: GNOME, KDE Plasma, Xfce, Cinnamon, MATE, Lxqt, LXDE, SOAS, Budgie, COSMIC</li>
+					<li>Release type: Periodical, every 6 months</li>
+					<li>Maintainer: Red Hat, LLC (American for-profit company)</li>
+				</ul>
+
+				<h3 class="distro"><a href="https://manjaro.org/">Manjaro</a></h3>
+				<p>Manjaro is a controversial and mostly redundant distro. It unnecessarily delays package updates for up to 3 weeks for the sake of testing packages that don't need tested, it has stability issues with AUR packages (caused by the previous point), and its development team is filled with drama. So why is it even listed here? Mainly because casual users won't be affected by any of this for the most part. It's still good for dipping your feet into the Arch ecosystem. Just be aware that there are similar distros such as CachyOS and EndeavourOS that might provide a better experience depending on your skill level and use cases.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('ManjaroRating')">Beginner friendliness: 7.5/10</li>
+					<div id="ManjaroRating" class="hidden">
+						<ol>
+							<li>❌ Only offers an unconfigured firewall</li>
+							<li>〰️ Hello app links to a wiki that covers the basics, but the site is partially broken at the time of writing</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Multiple Windows-like desktop environments are available (as separate ISOs)</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>✔️ Supports automatic, unattended updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>❌ Holds package versions back for stability, but creates instabilities with AUR packages by doing so</li>
+						</ol>
+					</div>
+					<li>Base distro: Arch</li>
+					<li>Available desktop environments: KDE Plasma, Xfce, GNOME, Cinnamon</li>
+					<li>Release type: Rolling</li>
+					<li>Maintainer: Manjaro GmbH & Co. KG (German for-profit company)</li>
+				</ul>
+
+				<h3 class="distro"><a href="https://get.opensuse.org/desktop/">openSUSE</a></h3>
+				<p>openSUSE is catered more towards technical people but it's not insanely complex to get into. It offers two separate versions that differ in the way the distro receives updates. Tumbleweed is a rolling release and is always running the newest software, while Leap receives one major update per year and does not constantly push new software versions. Despite being a rolling release distro, Tumbleweed packages are tested to ensure stability, similar to Manjaro but it's actually stable.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('OpenSuseRating')">Beginner friendliness: 7/10 (Tumbleweed) | 6.5/10 (Leap)</li>
+					<div id="OpenSuseRating" class="hidden">
+						<ol>
+							<li>✔️ Offers file system snapshots, drive encryption, and supports secure boot</li>
+							<li>❌ Starter guide has two buttons that link to the same webpage and only covers downloading software</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Offers KDE Plasma as a desktop environment</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed (Tumbleweed) | 〰️ Upgrading can only be done through the terminal (Leap)</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>❌ The live image is a separate ISO that has missing features and doesn't reflect the functionality of the actual distro, so it can't be used for testing</li>
+						</ol>
+					</div>
+					<li>Base distro: Debian</li>
+					<li>Available desktop environments: KDE Plasma, GNOME, Xfce</li>
+					<li>Release type: Rolling (Tumbleweed); Periodical, every 12 months (Leap)</li>
+					<li>Maintainer: openSUSE Project (Self-organized, non-profit group of hobbyists)</li>
+				</ul>
+
+				<h3 class="distro"><a href="https://www.debian.org/">Debian</a></h3>
+				<p>Debian is a very old yet stable and robust distro. Software versions are typically held back until it's been verified to not cause bugs or other types of compatibility issues. It offers a wide variety of desktop environments but comes with a minimal amount of software, making it not as straightforward to use as some other distros.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('DebianRating')">Beginner friendliness: 6.5/10</li>
+					<div id="DebianRating" class="hidden">
+						<ol>
+							<li>❌ Does not offer any additional security features</li>
+							<li>❌ Only the default DE starter guide is available</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Multiple Windows-like desktop environments are available</li>
+							<li>✔️ GUI package manager is included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>〰️ Upgrading can only be done through the terminal</li>
+							<li>✔️ Proprietary apps and drivers can be easily installed</li>
+							<li>✔️ Website is non-predatory and easy to navigate</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
+					<li>Base distro: None</li>
+					<li>Available desktop environments: Cinnamon, GNOME, GNOME Flashback, KDE Plasma, Xfce, LXDE, Lxqt, MATE</li>
+					<li>Release type: Periodical, roughly every 2 years</li>
+					<li>Maintainer: Software in the Public Interest (American non-profit corporation)</li>
+				</ul>
+
+				<h3 class="distro"><a href="https://nixos.org/">NixOS</a></h3>
 				<p>NixOS is an immutable, terminal-centric distro that has several features designed for software developers. These features include but are not limited to: Saving exact system configurations to use on different PCs so development environments remain consistent, having multiple versions of the same software installed at the same time, testing potentially dangerous system changes in a virtual machine, and rolling back the system to a previous version if something does break.</p>
 				<ul>
-					<li>Beginner friendliness: 3/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: No</li>
+					<li class="rating" onclick="ToggleVis('NixRating')">Beginner friendliness: 6/10</li>
+					<div id="NixRating" class="hidden">
+						<ol>
+							<li>✔️ Distro is immutable and offers system rollbacks and package version backups</li>
+							<li>❌ Manual only covers the package manager</li>
+							<li>✔️ Installer uses a GUI</li>
+							<li>✔️ Multiple Windows-like desktop environments are available</li>
+							<li>❌ GUI package manager is not included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>〰️ Proprietary software can only be installed if that feature is enabled</li>
+							<li>〰️ Website can be confusing to navigate for beginners</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: None</li>
-					<li>Default desktop environments: GNOME, KDE Plasma</li>
+					<li>Available desktop environments: GNOME, KDE Plasma</li>
 					<li>Release type: Periodical, every 6 months</li>
 					<li>Maintainer: NixOS Contributors (Self-organized, non-profit group of hobbyists)</li>
 				</ul>
-				<img src="nixos.png">
 
-				<h3><a href="https://archlinux.org/">Arch</a></h3>
+				<h3 class="distro"><a href="https://archlinux.org/">Arch</a></h3>
 				<p>Arch Linux is an extremely barebones and lightweight distro. By default, you only get a terminal, a package manager, and a couple utility packages pre-installed. Arch and all Arch-based distros also have access to a special repo called the Arch User Repository (AUR). It features unofficial community-submitted packages, many of which give you the choice to either compile it yourself or download a pre-compiled binary. If you need a very specific piece of software that you can't find in the normal Arch repo, the AUR probably has at least one version of it. The downside to the AUR is that submissions aren't verified before being published, so it's possible for someone to upload malware that goes unnoticed for a while. If you're new to Linux, you should probably stick to one of the many Arch-based distros that are easier to install and configure.</p>
 				<ul>
-					<li>Beginner friendliness: 2/10</li>
-					<li>Includes starter guide: Yes</li>
-					<li>Includes GUI software manager: No</li>
+					<li class="rating" onclick="ToggleVis('ArchRating')">Beginner friendliness: 4/10</li>
+					<div id="ArchRating" class="hidden">
+						<ol>
+							<li>❌ Does not offer any additional security features</li>
+							<li>❌ Only an installation guide is available online</li>
+							<li>〰️ TUI installer can be accessed with the archinstall command</li>
+							<li>✔️ Multiple Windows-like desktop environments are available</li>
+							<li>❌ GUI package manager is not included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>❌ Proprietary apps and drivers cannot be easily installed</li>
+							<li>〰️ Website can be confusing to navigate for beginners</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
 					<li>Base distro: None</li>
-					<li>Default desktop environment: None</li>
+					<li>Available desktop environments: None</li>
 					<li>Release type: Rolling</li>
 					<li>Maintainer: Levente Polyak (German individual)</li>
 				</ul>
-				<img src="arch.png">
 	
-				<h3><a href="https://www.gentoo.org/downloads/">Gentoo</a></h3>
+				<h3 class="distro"><a href="https://voidlinux.org/">Void</a></h3>
+				<p>Void Linux is a general-purpose, terminal-centric, lightweight distro. It's similar to Manjaro in that it's a rolling release distro that holds package versions back for the sake of stability. Unlike Manjaro however, Void tends to actually be stable. It's mostly intended for people who want a clean, lightweight system that is 100% FOSS.</p>
+				<ul>
+					<li class="rating" onclick="ToggleVis('VoidRating')">Beginner friendliness: 3.5/10</li>
+					<div id="VoidRating" class="hidden">
+						<ol>
+							<li>❌ Does not offer any additional security features</li>
+							<li>✔️ Starter guide is available online</li>
+							<li>❌ Installer does not use a GUI</li>
+							<li>❌ All desktop environments need to be manually installed and configured</li>
+							<li>❌ GUI package manager is not included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>❌ Proprietary apps and drivers cannot be easily installed</li>
+							<li>〰️ Website can be confusing to navigate for beginners</li>
+							<li>✔️ No major quirks</li>
+						</ol>
+					</div>
+					<li>Base distro: None</li>
+					<li>Available desktop environments: Xfce</li>
+					<li>Release type: Rolling</li>
+					<li>Maintainer: Void Linux Contributors (Self-organized, non-profit group of hobbyists)</li>
+				</ul>
+	
+				<h3 class="distro"><a href="https://www.gentoo.org/downloads/">Gentoo</a></h3>
 				<p>Gentoo is a very unusual distro. It ships with it's own unique software manager that compiles all programs from source rather than downloading precompiled binaries. This is supposedly for security and optimization purposes but it's hardly worth the compile times. Much like Arch, Gentoo is also extremely barebones and does not come with a desktop environment by default. If you're reading through this guide, you likely have absolutely no reason to use this distro. I think the best thing Gentoo has going for it is that it's available for just about every CPU architecture you can imagine, so I guess if you need to run Linux on a specialized device, Gentoo will likely be able to do it.</p>
 				<ul>
-					<li>Beginner friendliness: 1/10</li>
-					<li>Includes starter guide: Yes (Online only)</li>
-					<li>Includes GUI software manager: No</li>
+					<li class="rating" onclick="ToggleVis('GentooRating')">Beginner friendliness: 1.5/10</li>
+					<div id="GentooRating" class="hidden">
+						<ol>
+							<li>❌ Does not offer any additional security features</li>
+							<li>❌ Only an installation guide is available online</li>
+							<li>❌ Installer does not use a GUI</li>
+							<li>❌ All desktop environments need to be manually installed and configured</li>
+							<li>❌ GUI package manager is not included</li>
+							<li>❌ Does not support automatic updates</li>
+							<li>✔️ Upgrading not needed</li>
+							<li>❌ Proprietary apps and drivers cannot be easily installed</li>
+							<li>〰️ Website can be confusing to navigate for beginners</li>
+							<li>❌ All packages need to be compiled from source, which can take a significant amount of time and energy</li>
+						</ol>
+					</div>
 					<li>Base distro: None</li>
-					<li>Default desktop environment: None</li>
+					<li>Available desktop environments: None</li>
 					<li>Release type: Rolling</li>
 					<li>Maintainer: Gentoo Authors (Non-profit group of hobbyists)</li>
 				</ul>
@@ -678,7 +889,7 @@
 			<h1 id="conclusion">Conclusion</h1>
 			<p>If you've made it all the way through the guide then congratulations - you're now a Linux user! The end of this guide marks the beginning of your journey. Don't be discouraged if things start off a little rough. It's a brand new operating system and it could take some time to get used to, especially if you're looking to do more advanced things with it. If you need help, you can always refer back to this guide or any other resource; or you could just ask me. There's a decent chance that any problem you encounter is similar to one I've encountered.</p>
 			<p>If you <i>haven't</i> made it all the way through the guide and skipped to the end without installing Linux, that's okay too. There's a lot to unpack here and I don't blame you if you find it overwhelming. If you have any questions feel free to ask me. Linux isn't going anywhere, so you can always come back and try again later.</p>
-			<p>Either way, thank you for reading my guide and being interested in Linux. I'm passionate about this because I believe everyone deserves to use a private, secure, and free operating system; and for the average person, Linux is currently the only practical option for that. Like I said in the intro, if you find any problems or have suggestions to add or change something, feel free to create an issue on <a href="https://github.com/LambdaGaming/Guides">GitHub.</a></p>
+			<p style="margin-bottom: 0; padding-bottom: 20px;">Either way, thank you for reading my guide and being interested in Linux. I'm passionate about this because I believe everyone deserves to use a private, secure, and free operating system; and for the average person, Linux is currently the only practical option for that. Like I said in the intro, if you find any problems or have suggestions to add or change something, feel free to create an issue on <a href="https://github.com/LambdaGaming/Guides">GitHub.</a></p>
 		</div>
 	</body>
 </html>

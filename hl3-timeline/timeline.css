@@ -4,16 +4,12 @@
 
 body {
 	background-image: url( "background.jpg" );
-	margin: 0;
-	padding: 0;
 }
 
 h1 {
 	color: var( --orange );
 	text-shadow: 1px 1px 6px var( --orange );
 	font-size: 50px;
-	margin-top: 0;
-	padding-top: 20px;
 }
 
 h3 {
@@ -208,6 +204,8 @@ input {
 	.main {
 		margin: auto;
 		width: 100%;
+		padding-left: 0;
+		padding-right: 0;
 	}
 
 	.timeline {
